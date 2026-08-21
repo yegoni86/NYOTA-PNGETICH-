@@ -1,0 +1,94 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,
+body{
+    width:100%;
+    min-height:100%;
+}
+
+body{
+    min-height:100vh;
+    background:#064e3b;
+    color:#fff;
+    font-family:'Poppins',sans-serif;
+}
+
+/* =================================
+   FULL SCREEN HERO
+================================= */
+
+.hero{
+    position:relative;
+    width:100%;
+    min-height:100vh;
+    overflow-x:hidden;
+    overflow-y:auto;
+
+    background:
+        radial-gradient(
+            circle at 10% 10%,
+            rgba(34,197,94,.35),
+            transparent 28%
+        ),
+        radial-gradient(
+            circle at 90% 90%,
+            rgba(59,130,246,.35),
+            transparent 28%
+        ),
+        linear-gradient(
+            135deg,
+            #064e3b,
+            #1e40af
+        );
+}
+
+/* Bottom green glow */
+
+.hero::before{
+    content:"";
+    position:absolute;
+
+    width:650px;
+    height:650px;
+
+    left:50%;
+    bottom:-430px;
+
+    transform:translateX(-50%);
+
+    background:rgba(22,163,74,.35);
+
+    filter:blur(110px);
+
+    border-radius:50%;
+    pointer-events:none;
+}
+
+/* =================================
+   FULL WIDTH CONTAINER
+================================= */
+
+.container{
+    position:relative;
+    z-index:2;
+
+    width:100%;
+    max-width:none;
+    min-height:100vh;
+
+    margin:0;
+
+    padding:20px 18px 40px;
+}
+
+/* =================================
+   LOGO
+================================= */
+
+.logo{
+    display:flex;
+    justify-content:center
